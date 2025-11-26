@@ -1,0 +1,47 @@
+
+/* Student Name: Joanne Brennan Elliott */
+/* Student Number: X23410001*/
+/* Web Design and Client Side Scripting */
+/* Week 10 Lab option 5 28.11.2025  
+Question 6
+Create a grocery list application where users can add and remove items from a list. 
+The list should be displayed as a bulleted unordered list*/
+
+body{
+
+	font-family: Arial, sans-serif;		 /* Clean, modern font */		
+	color:black;      					/* Black text for readability */
+	font-weight:bold;
+	background-color:#f8f9fa;
+ 	display:flex;
+	flex-direction:column;
+ 	align-items:center;
+ 	height:100vh;
+	text-align:center;				 	 /* Centered text alignment */
+  	border-radius: 8px;                  /* Slightly rounded corners for a softer look */
+}
+ 
+h2{
+	 font-size:3.5rem;
+ 	text-align:center;
+ 	margin-bottom:15px;	
+ }
+ 
+ul{ 
+    list-style-type:disc;
+	font-size:1.5rem;
+	margin-top: 15px; 
+}
+ 
+list{ margin: 5px 0;
+}
+ 
+ 
+/*   to do
+<ul style="list-style-type:disc;">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>  
+
+*/

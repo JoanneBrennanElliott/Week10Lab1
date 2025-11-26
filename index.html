@@ -1,0 +1,39 @@
+<!-- Student Name: Joanne Brennan Elliott 
+Student Number: X23410001 
+Web Design and Client Side Scripting 
+Week 10 Lab option 5 28.11.2025  
+Index.html
+Complete any 1 of the following - upload to GitHub and share the link
+
+Question 6
+Create a grocery list application where users can add and remove items from a list. 
+The list should be displayed as a bulleted unordered list
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+	<meta charset="UTF-8">
+		<title>Week10 Shopping List</title>
+		<link rel="stylesheet" href="style/style.css"/>    <!-- Link to external CSS file -->
+	</head>
+	
+	<body id="main">
+	
+        <!--Title -->
+        <div class="title"><h2>My Shopping List </h2></div>
+      
+		<label for="items" > Shopping Items </label>
+		<input type="text" id="groceryGoods">
+
+		<button onclick="groceryInput()">Add</button>
+		
+		<button onclick="groceryRemove()">Remove</button>
+		
+		<ul id="groceryList"></ul>
+	
+
+		<script src="script.js"></script>
+	</body>	
+</html>
+
